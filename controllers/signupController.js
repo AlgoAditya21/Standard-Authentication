@@ -14,6 +14,6 @@ function signup(req,res){
   const newUser={id:Date.now().toString(),name,email,password};
   users.push(newUser);
 
-  return res.status(201).json({message:'signup is successful',user:{ id:newUser.id,name,email}});
+  return res.status(201).json({message:'signup is successful'});
 }
 module.exports={signup};

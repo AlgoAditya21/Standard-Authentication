@@ -14,7 +14,7 @@ function login(req,res){
     return res.status(401).json({message:'invalid email ya password'});
   }
   const payload={id:user.id,name:user.name,email:user.email};
-  const token=jwt.sign(payload,JWT_SECRET,{expiresIn:'1h'});
+  const token=jwt.sign(payload,JWT_SECRET);
   return res.json({message:'login successful',token});
 }
 module.exports={login};
